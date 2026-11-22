@@ -7,7 +7,7 @@ in this repo has not been use any kind of Coding Agent or Assisted coding for th
 
 # Prerequisites 
 ##  Fronented : 
-- Node JS
+- Node JS >= 22.22.3
 - Angular cli (we use anguar 22)
 
 ## Backend
@@ -39,6 +39,13 @@ Please note that if the databse is not reachable or there are not the corrent pe
 ## FE 
 
 once installed all deps you can go to frotnend folder and run the fronend with "ng serve", please verify if the backend is lissening to the same addres as he proxy-conf.file
+
+
+# Standard ports and healtz api 
+
+health endpoint : /api/healthz
+FE standard port : 4200 
+BE standard port : 8000
 
 ## ADRS 
 
