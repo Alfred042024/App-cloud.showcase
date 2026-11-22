@@ -1,5 +1,9 @@
 # Demo Storing urls app 
+## Why this app exist 
 
+this is a Simple CRD app that manages urls in a table, this is the base for the final objective better put hands and learn python backend developing and refresh angular newer version
+
+in this repo has not been use any kind of Coding Agent or Assisted coding for the scope of project itself, this is about to learn not to do the best code in all githab 
 
 # Prerequisites 
 ##  Fronented : 
@@ -28,9 +32,19 @@ go to the Frontend folder and install all the deps with "npm install"
 # How to run 
 
 ## BE 
-go to the foler BE with your prefered command line and use the following command "uv run fastapi dev" if you want to run it in dev mode, otherwise remove "dev" from he command . 
+go to the foler BE with your prefered command line and use the following command "uv run fastapi dev" if you want to run it in dev mode
+
 Please note that if the databse is not reachable or there are not the corrent permissions or user the app  will not start 
 
 ## FE 
 
 once installed all deps you can go to frotnend folder and run the fronend with "ng serve", please verify if the backend is lissening to the same addres as he proxy-conf.file
+
+## ADRS 
+
+i chooses postgress for practice with an open-sourced alternative and practiced roles and permissions wit one of the most used databases. 
+A similar motivation we used the library psycopg for manually use sql quarys and managing pool connections
+
+The errors are vary basic for the scope of this app for the reason he looking the app itself we dosen't need and kind complex error managing 
+
+To simplyfy the cors for dev we used the option to admit proxy-conf.json in the frontend instead managing the cors in the backend
