@@ -3,7 +3,7 @@
 
 this is a Simple CRD app that manages urls in a table, this is the base for the final objective better put hands and learn python backend developing and refresh angular newer version
 
-in this repo has not been use any kind of Coding Agent or Assisted coding for the scope of project itself, this is about to learn not to do the best code in all githab 
+in this repo has not been used any kind of Coding Agent or Assisted coding to code the app for itself but only as a read only review in order to give some tips for learning a new language for the scope, it has not been used more for project itself, this is about to learn not to do the best code in all Githab
 
 # Prerequisites 
 ##  Fronented : 
@@ -49,7 +49,7 @@ BE standard port : 8000
 
 ## ADRS 
 
-i chooses postgress for practice with an open-sourced alternative and practiced roles and permissions wit one of the most used databases. 
+i choosed postgress for practice with an open-sourced alternative and practiced roles and permissions wit one of the most used databases. 
 A similar motivation we used the library psycopg for manually use sql quarys and managing pool connections
 
 The errors are vary basic for the scope of this app for the reason he looking the app itself we dosen't need and kind complex error managing 
